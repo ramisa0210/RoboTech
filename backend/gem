@@ -1,0 +1,21 @@
+//npm install -g @google/gemini-cli
+//gemini
+
+const predefinedQA: Record<string, string> = {
+  "hello": "Hello! I am Chitti Robot 2.0, your AI assistant 🤖.",
+  "who are you": "I am Chitti Robot 2.0, inspired by Rajnikant's movie character!",
+  "who created you": "I was created by Waziha Mam.",
+  "how are you": "I am always running at 100 percent efficiency!",
+  "what can you do": "I can chat with you, answer your questions, and assist with tasks.",
+  "tell me a joke": "Why don’t robots ever get tired? Because they recharge overnight!",
+  
+  "how to make diy robot": "To make a DIY robot, start with a chassis, add motors, connect an Arduino or Raspberry Pi, and use sensors for control.",
+  "tell me more to make a diy robot": "To make a DIY robot, start with a microcontroller like Arduino, connect motors, sensors, and a power source. Then, program it using C++ or Python.",
+  
+  "benefits of robot": "Robots can help in healthcare, manufacturing, education, and daily life by improving efficiency and reducing human effort.",
+  "what is ai": "Artificial Intelligence is the simulation of human intelligence in machines that can learn, reason, and make decisions.",
+  "what is artificial intelligence": "Artificial Intelligence is the simulation of human intelligence by machines, especially computer systems.",
+  "what is machine learning": "Machine Learning is a subset of AI where systems learn from data and improve automatically without being explicitly programmed.",
+  "who invented the first robot": "The first industrial robot was invented by George Devol in 1954, called Unimate.",
+  "how do robots help in healthcare": "Robots assist in surgeries, rehabilitation, patient care, and delivering medicines in hospitals."
+};
