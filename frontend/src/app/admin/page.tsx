@@ -12,19 +12,26 @@ interface Product {
 export default function AdminProductsPage() {
   const [products, setProducts] = useState<Product[]>([]);
 
+  const API_URL =
+    process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+
   useEffect(() => {
-    fetch("http://localhost:5000/api/products")
+    fetch(`${API_URL}/api/products`)
       .then((res) => res.json())
-      .then((data) => setProducts(data));
+      .then((data) => setProducts(data))
+      .catch((err) => console.error("Error:", err));
   }, []);
 
   return (
     <div>
       <h1>Products</h1>
       <Link href="/admin/products/new">Add New</Link>
+
       <ul>
         {products.map((p) => (
-          <li key={p._id}>{p.name} - ${p.price}</li>
+          <li key={p._id}>
+            {p.name} - ${p.price}
+          </li>
         ))}
       </ul>
     </div>
